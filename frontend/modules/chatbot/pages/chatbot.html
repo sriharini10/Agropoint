@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>AgroPoint - அக்ரோபாட்</title>
+  <link rel="stylesheet" href="../../../css/global.css">
+  <link rel="stylesheet" href="../css/chatbot.css">
+</head>
+<body>
+  <div id="navbarPlaceholder"></div>
+  <div class="page-layout flex">
+    <div id="sidebarPlaceholder"></div>
+    <main class="main-content">
+      <div class="container">
+        <div class="chatbot-wrapper card mt-md">
+          <div class="chatbot-header">
+            <span class="bot-avatar">🤖</span>
+            <div>
+              <h2>அக்ரோபாட்</h2>
+              <p id="assistantRole">நுகர்வோர் உதவியாளர்</p>
+            </div>
+            <div style="margin-left:auto;">
+              <select id="botLang" class="form-select" style="width:auto;">
+                <option value="en">English</option>
+                <option value="ta">தமிழ்</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="quick-chips" id="quickChips">
+            <button class="chip" type="button" onclick="sendQuick(this.textContent)">பயிர் எப்படி பதிவு செய்வது?</button>
+            <button class="chip" type="button" onclick="sendQuick(this.textContent)">டிமாண்ட் அலர்ட் என்றால் என்ன?</button>
+            <button class="chip" type="button" onclick="sendQuick(this.textContent)">உபகரண வாடகை உதவி</button>
+            <button class="chip" type="button" onclick="sendQuick(this.textContent)">ஆர்டர் செய்வது எப்படி?</button>
+            <button class="chip" type="button" onclick="sendQuick(this.textContent)">அருகிலுள்ள விவசாயிகள்</button>
+          </div>
+
+          <div class="chatbot-messages" id="chatMessages">
+            <div class="bot-msg">
+              <span class="msg-avatar">🤖</span>
+              <div class="msg-bubble bot-bubble" id="greetingMsg">வணக்கம்! நான் AgroBot. இன்று உங்களுக்கு எப்படி உதவலாம்?</div>
+            </div>
+          </div>
+
+          <div class="chatbot-input">
+            <input type="text" id="chatInput" class="form-input" placeholder="பயிர், விலை, ஆர்டர், அல்லது விவசாயிகள் பற்றி கேளுங்கள்...">
+            <button class="btn btn-primary" id="sendBtn" type="button">அனுப்பு</button>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script src="../../../js/api.js"></script>
+  <script src="../../../js/utils.js"></script>
+  <script src="../js/smart-chatbot.js"></script>
+</body>
+</html>

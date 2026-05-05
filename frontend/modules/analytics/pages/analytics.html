@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>AgroPoint - Revenue Analytics</title>
+  <link rel="stylesheet" href="../../../css/global.css">
+  <link rel="stylesheet" href="../css/analytics.css">
+</head>
+<body>
+  <div id="navbarPlaceholder"></div>
+  <div class="page-layout flex">
+    <div id="sidebarPlaceholder"></div>
+    <main class="main-content">
+      <div class="container analytics-shell">
+        <section class="analytics-hero mt-md">
+          <div>
+            <p class="analytics-eyebrow" id="analyticsHeroEyebrow">Profit & Revenue Analytics</p>
+            <h1 id="analyticsHeroTitle">Understand earnings, demand, and what to grow next.</h1>
+            <p class="analytics-subtitle" id="analyticsHeroSubtitle">Track revenue, profit, monthly income, best-selling crops, organic sales mix, and customer demand trends in one place.</p>
+          </div>
+          <div class="analytics-note" id="profitNote">
+            <strong>Loading insights...</strong>
+            <span>We are preparing your earnings breakdown.</span>
+          </div>
+        </section>
+
+        <section class="grid-5 analytics-stats mt-lg" id="analyticsStats">
+          <div class="card analytics-stat-card analytics-stat-card--loading"><div class="card-body"><div class="spinner"></div></div></div>
+        </section>
+
+        <section class="grid-2 mt-lg analytics-main-grid">
+          <div class="card analytics-panel analytics-panel--chart">
+            <div class="card-body">
+              <div class="analytics-panel__header">
+                <div>
+                  <p class="analytics-section-label" id="analyticsBarLabel">Bar Chart</p>
+                  <h3 id="analyticsMonthlySalesTitle">Monthly Sales</h3>
+                </div>
+                <p class="text-muted" id="analyticsRevenueTrendText">Revenue bars with profit trend</p>
+              </div>
+              <div id="revenueChart" class="analytics-chart-host"></div>
+            </div>
+          </div>
+
+          <div class="card analytics-panel analytics-panel--chart">
+            <div class="card-body">
+              <div class="analytics-panel__header">
+                <div>
+                  <p class="analytics-section-label" id="analyticsPieLabel">Pie Chart</p>
+                  <h3 id="analyticsCategoryTitle">Crop Category Distribution</h3>
+                </div>
+                <p class="text-muted" id="analyticsCategoryText">Based on sold crops and revenue share</p>
+              </div>
+              <div id="categoryChart" class="analytics-chart-host"></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="grid-2 mt-lg analytics-detail-grid">
+          <div class="card analytics-panel">
+            <div class="card-body">
+              <div class="analytics-panel__header">
+                <div>
+                  <p class="analytics-section-label" id="analyticsSalesMixLabel">Sales Mix</p>
+                  <h3 id="analyticsSalesMixTitle">Organic vs Non-Organic Sales</h3>
+                </div>
+              </div>
+              <div id="salesMix"></div>
+            </div>
+          </div>
+
+          <div class="card analytics-panel">
+            <div class="card-body">
+              <div class="analytics-panel__header">
+                <div>
+                  <p class="analytics-section-label" id="analyticsCustomerInsightLabel">Customer Insight</p>
+                  <h3 id="analyticsDemandTitle">Demand Trends</h3>
+                </div>
+                <p class="text-muted" id="analyticsDemandText">Recent customer searches and wishlists</p>
+              </div>
+              <div id="demandTrends"></div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+  </div>
+  <script src="../../../js/api.js"></script>
+  <script src="../../../js/utils.js"></script>
+  <script src="../js/analytics.js"></script>
+</body>
+</html>

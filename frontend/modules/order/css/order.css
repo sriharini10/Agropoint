@@ -1,0 +1,120 @@
+/* AgroPoint - Order Module Styles */
+.order-review-list {
+  display: grid;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.order-review-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 12px;
+  border-radius: 14px;
+  background: #f7faf5;
+  border: 1px solid var(--color-border);
+}
+
+.order-review-item p {
+  margin: 4px 0 0;
+}
+
+.review-modal[hidden] {
+  display: none;
+}
+
+.review-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 2000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.review-modal__backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(20, 31, 21, 0.52);
+}
+
+.review-modal__dialog {
+  position: relative;
+  z-index: 1;
+  width: min(100%, 560px);
+}
+
+.farmer-order-card {
+  padding: 18px 0;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.farmer-order-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.farmer-order-panel {
+  padding: 14px;
+  border-radius: 16px;
+  border: 1px solid var(--color-border);
+  background: #f9fbf8;
+}
+
+.farmer-order-panel h4 {
+  margin: 0 0 10px;
+  color: var(--color-primary-dark);
+}
+
+.farmer-order-panel p {
+  margin: 6px 0;
+}
+
+.farmer-order-items {
+  display: grid;
+  gap: 10px;
+}
+
+.farmer-order-item {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  align-items: flex-start;
+  padding: 12px;
+  border-radius: 14px;
+  background: #fff;
+  border: 1px solid rgba(46, 125, 50, 0.08);
+}
+
+.farmer-order-meta {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.farmer-order-chip {
+  display: inline-flex;
+  padding: 7px 10px;
+  border-radius: 999px;
+  background: #eef7ea;
+  color: #2e7d32;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+@media (max-width: 768px) {
+  .order-review-item {
+    flex-direction: column;
+  }
+
+  .farmer-order-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .farmer-order-item {
+    flex-direction: column;
+  }
+}

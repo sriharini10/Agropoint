@@ -1,0 +1,138 @@
+/* AgroPoint - Search Module Styles */
+.search-hero {
+  display: grid;
+  gap: 18px;
+  padding: 22px;
+  border-radius: var(--radius-lg);
+  background: linear-gradient(135deg, #f4fbef 0%, #ffffff 100%);
+  border: 1px solid var(--color-border);
+}
+
+.search-kicker {
+  margin: 0 0 6px;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--color-primary);
+  font-weight: 700;
+}
+
+.search-hero h1 {
+  margin: 0 0 8px;
+  font-size: clamp(24px, 4vw, 36px);
+}
+
+.search-shell {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.search-shell__input {
+  flex: 1;
+  min-width: 0;
+}
+
+.search-results-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.search-result-card {
+  display: grid;
+  grid-template-columns: 140px minmax(0, 1fr) auto;
+  gap: 18px;
+  align-items: center;
+  padding: 16px;
+}
+
+.search-result-card__media {
+  width: 140px;
+  height: 120px;
+  border-radius: 16px;
+  overflow: hidden;
+  background: #f3f6ef;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.search-result-card__content {
+  min-width: 0;
+}
+
+.search-result-card__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.search-result-card__title {
+  margin: 0 0 8px;
+  font-size: 20px;
+}
+
+.search-result-card__price {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--color-primary-dark);
+  white-space: nowrap;
+}
+
+.search-result-card__meta,
+.search-result-card__description {
+  margin: 0;
+}
+
+.search-result-card__description {
+  margin-top: 6px;
+  line-height: 1.5;
+}
+
+.search-result-card__actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.search-result-card__farmer-link {
+  border: 0;
+  background: transparent;
+  padding: 0;
+  color: var(--color-primary-dark);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  .search-shell {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .search-result-card {
+    grid-template-columns: 1fr;
+  }
+
+  .search-result-card__media {
+    width: 100%;
+    height: 180px;
+  }
+
+  .search-result-card__top {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .search-result-card__actions {
+    justify-content: stretch;
+  }
+
+  .search-result-card__actions .btn {
+    width: 100%;
+  }
+}

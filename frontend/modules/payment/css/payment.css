@@ -1,0 +1,61 @@
+/* AgroPoint - Payment Module Styles */
+.payment-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.payment-filter {
+  width: 180px;
+}
+
+.payment-list {
+  display: grid;
+  gap: 16px;
+}
+
+.payment-card {
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: 18px;
+  background: #fff;
+}
+
+.payment-card__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+
+.payment-card__header h3 {
+  margin: 0 0 4px;
+}
+
+.payment-splits {
+  margin-top: 12px;
+  padding: 12px;
+  border-radius: 12px;
+  background: #f6faf4;
+}
+
+.payment-split-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 6px 0;
+}
+
+@media (max-width: 768px) {
+  .payment-toolbar,
+  .payment-card__header,
+  .payment-split-row {
+    flex-direction: column;
+  }
+
+  .payment-filter {
+    width: 100%;
+  }
+}

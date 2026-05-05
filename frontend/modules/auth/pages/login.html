@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>AgroPoint – Login</title>
+  <link rel="stylesheet" href="../../../css/global.css">
+  <link rel="stylesheet" href="../css/auth.css">
+</head>
+<body class="auth-body">
+  <div class="auth-container">
+    <div class="auth-brand">
+      <span style="font-size:48px;">🌾</span>
+      <h1 class="brand-name" data-i18n="app_name">AgroPoint</h1>
+      <p data-i18n="tagline">Connecting Farmers & Consumers Directly</p>
+    </div>
+    <div class="auth-card card">
+      <div class="card-body">
+        <h2 data-i18n="auth.login">Login</h2>
+        <p class="text-muted" style="margin-bottom:var(--sp-lg);" data-i18n="auth.login_with">Login to your account</p>
+
+        <div id="alertBox"></div>
+
+        <form id="loginForm" novalidate>
+          <div class="form-group">
+            <label class="form-label" for="emailOrPhone" data-i18n="auth.email">Email / Phone</label>
+            <input type="text" id="emailOrPhone" class="form-input" data-i18n-placeholder="auth.email_or_phone_placeholder" placeholder="Email or 10-digit phone" required>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="password" data-i18n="auth.password">Password</label>
+            <div style="position:relative;">
+              <input type="password" id="password" class="form-input" data-i18n-placeholder="auth.password_placeholder" placeholder="Your password" required>
+              <button type="button" class="show-pwd-btn" onclick="togglePassword('password')">👁</button>
+            </div>
+          </div>
+          <a href="forgot-password.html" class="text-muted" style="font-size:13px;" data-i18n="auth.forgot_password">Forgot Password?</a>
+          <button type="submit" class="btn btn-primary btn-full mt-md" data-i18n="auth.login">Login</button>
+        </form>
+
+        <p class="mt-md text-center" style="font-size:14px;">
+          <span data-i18n="auth.no_account">Don't have an account?</span>
+          <a href="register.html" data-i18n="auth.register">Register</a>
+        </p>
+
+        <!-- Language Selector -->
+        <div class="lang-switcher mt-md">
+          <button onclick="setLanguage('en')" class="btn btn-outline btn-sm">English</button>
+          <button onclick="setLanguage('ta')" class="btn btn-outline btn-sm">தமிழ்</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="../../../js/api.js"></script>
+  <script src="../../../js/utils.js"></script>
+  <script src="../../../js/validation.js"></script>
+  <script src="../js/login.js"></script>
+</body>
+</html>

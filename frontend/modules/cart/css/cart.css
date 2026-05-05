@@ -1,0 +1,28 @@
+/* AgroPoint – Cart Module Styles */
+.cart-layout { display: grid; grid-template-columns: 1fr 320px; gap: var(--sp-xl); align-items: start; }
+@media (max-width: 768px) { .cart-layout { grid-template-columns: 1fr; } }
+
+.farmer-group-header {
+  background: #E8F5E9; border-radius: var(--radius-md); padding: var(--sp-sm) var(--sp-md);
+  font-weight: 700; color: var(--color-primary-dark); margin-bottom: var(--sp-sm);
+  display: flex; align-items: center; gap: var(--sp-sm);
+}
+.cart-item {
+  display: flex; align-items: center; gap: var(--sp-md);
+  border: 1px solid var(--color-border); border-radius: var(--radius-md);
+  padding: var(--sp-md); margin-bottom: var(--sp-sm); background: var(--color-surface);
+}
+.cart-item-emoji { font-size: 36px; flex-shrink: 0; }
+.cart-item-info  { flex: 1; }
+.cart-item-info h3 { font-size: 15px; }
+.cart-item-price { font-weight: 700; color: var(--color-primary); }
+.qty-control { display: flex; align-items: center; gap: 8px; margin-top: 6px; }
+.qty-btn { width: 28px; height: 28px; border-radius: 50%; border: 1.5px solid var(--color-primary); background: none; cursor: pointer; font-weight: 700; color: var(--color-primary); }
+.qty-val { font-weight: 700; min-width: 24px; text-align: center; }
+
+.summary-row { display: flex; justify-content: space-between; margin-bottom: 10px; font-size: 14px; }
+.total-row    { font-size: 16px; }
+.nearby-tip   { background: #FFF3E0; border-radius: var(--radius-md); padding: var(--sp-sm) var(--sp-md); font-size: 13px; color: var(--color-warning); margin-top: var(--sp-sm); }
+
+.empty-cart { text-align: center; padding: var(--sp-2xl); }
+.empty-cart-icon { font-size: 64px; display: block; margin-bottom: var(--sp-md); }

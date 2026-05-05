@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>AgroPoint – Add Product</title>
+  <link rel="stylesheet" href="../../../css/global.css">
+  <link rel="stylesheet" href="../../farmer/css/farmer.css">
+  <link rel="stylesheet" href="../css/product.css">
+</head>
+<body>
+  <div id="navbarPlaceholder"></div>
+  <div class="page-layout flex">
+    <div id="sidebarPlaceholder"></div>
+    <main class="main-content">
+      <div class="container">
+        <h1 class="mt-md" data-i18n="farmer.add_crop">Add New Crop</h1>
+        <div id="alertBox"></div>
+
+        <div class="card mt-md product-form">
+          <div class="card-body">
+            <form id="addProductForm" novalidate>
+              <div class="grid-2">
+                <div class="form-group">
+                  <label class="form-label" data-i18n="farmer.crop_name">Crop Name</label>
+                  <input type="text" id="cropName" class="form-input" placeholder="e.g. Tomato / தக்காளி" required>
+                </div>
+                <div class="form-group">
+                  <label class="form-label" data-i18n="farmer.category">Category</label>
+                  <select id="category" class="form-select">
+                    <option value="grains">Grains / Cereals</option>
+                    <option value="vegetables">Vegetables</option>
+                    <option value="fruits">Fruits</option>
+                    <option value="dairy">Dairy</option>
+                    <option value="pulses">Pulses</option>
+                    <option value="spices">Spices</option>
+                    <option value="others">Others</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label class="form-label" data-i18n="farmer.price_per_kg">Price (₹)</label>
+                  <input type="number" id="price" class="form-input" placeholder="Price per unit" min="0" required>
+                </div>
+                <div class="form-group">
+                  <label class="form-label" data-i18n="farmer.unit">Unit</label>
+                  <select id="unit" class="form-select">
+                    <option value="kg">Kg</option>
+                    <option value="ton">Ton</option>
+                    <option value="piece">Piece</option>
+                    <option value="dozen">Dozen</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label class="form-label" data-i18n="farmer.stock">Stock Available</label>
+                  <input type="number" id="stock" class="form-input" placeholder="e.g. 100" min="0" required>
+                </div>
+                <div class="form-group">
+                  <label class="form-label" data-i18n="farmer.upload_image">Product Image</label>
+                  <input type="file" id="productImage" class="form-input" accept="image/*">
+                  <div id="imagePreview" style="margin-top:8px;"></div>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" data-i18n="farmer.description">Description</label>
+                <textarea id="description" class="form-textarea" placeholder="Describe your crop, farming method, freshness…"></textarea>
+              </div>
+
+              <!-- Organic Toggle -->
+              <div class="organic-toggle-row form-group">
+                <label class="form-label mb-0" data-i18n="farmer.is_organic">Is this crop Organic?</label>
+                <label class="toggle-switch">
+                  <input type="checkbox" id="isOrganic" onchange="handleOrganicToggle(this)">
+                  <span class="toggle-slider"></span>
+                </label>
+                <span id="organicBadgePreview" style="display:none;" class="organic-active-badge">🌿 Organic</span>
+                <small id="organicNote" style="display:none;color:var(--color-primary);font-size:12px;">No chemical fertilizers used</small>
+              </div>
+
+              <button type="submit" class="btn btn-primary" data-i18n="common.submit">Submit Product</button>
+              <button type="button" class="btn btn-outline ml-sm" onclick="history.back()" data-i18n="common.cancel">Cancel</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script src="../../../js/api.js"></script>
+  <script src="../../../js/utils.js"></script>
+  <script src="../../../js/validation.js"></script>
+  <script src="../js/product.js"></script>
+</body>
+</html>

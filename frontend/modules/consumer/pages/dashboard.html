@@ -1,0 +1,52 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>AgroPoint - Consumer Dashboard</title>
+  <link rel="stylesheet" href="../../../css/global.css">
+  <link rel="stylesheet" href="../css/consumer.css">
+  <link rel="stylesheet" href="../../product/css/product.css">
+</head>
+<body>
+  <div id="navbarPlaceholder"></div>
+  <div class="page-layout flex">
+    <div id="sidebarPlaceholder"></div>
+    <main class="main-content">
+      <div class="container">
+        <div id="dashboardLanguageSwitcher" class="mt-md" style="display:flex;justify-content:flex-end;"></div>
+        <div class="consumer-search-bar mt-md">
+          <input type="text" id="searchInput" class="form-input search-big"
+            data-i18n-placeholder="consumer.search_placeholder"
+            placeholder="Search crops... (e.g. Tomato, Millets, Organic Onion)">
+          <button class="btn btn-primary" id="dashboardSearchBtn" type="button" data-i18n-aria-label="search.search_button" aria-label="Search">🔍</button>
+        </div>
+
+        <div class="filter-bar flex gap-sm mt-sm">
+          <button class="filter-chip active" type="button" data-filter-products="" data-i18n="common.all">All</button>
+          <button class="filter-chip" type="button" data-filter-products="organic" data-i18n="common.organic">Organic</button>
+          <button class="filter-chip" type="button" data-filter-products="vegetables" data-i18n="category.vegetables">Vegetables</button>
+          <button class="filter-chip" type="button" data-filter-products="fruits" data-i18n="category.fruits">Fruits</button>
+          <button class="filter-chip" type="button" data-filter-products="grains" data-i18n="category.grains">Grains</button>
+          <button class="filter-chip" type="button" data-filter-products="dairy" data-i18n="category.dairy">Dairy</button>
+        </div>
+
+        <div class="section-header mt-lg flex-between">
+          <h2 data-i18n="consumer.products_near_you">Products Near You</h2>
+          <span class="text-muted" style="font-size:13px;" data-i18n="search.showing_nearby">Showing nearby results first</span>
+        </div>
+        <div id="productFeed" class="product-grid mt-md"><div class="spinner"></div></div>
+
+        <div class="section-header mt-xl flex-between">
+          <h2 data-i18n="consumer.nearby_trusted_farmers">Nearby Trusted Farmers</h2>
+        </div>
+        <div id="nearbyFarmers" class="farmers-grid mt-md"><div class="spinner"></div></div>
+      </div>
+    </main>
+  </div>
+  <div id="footerPlaceholder"></div>
+  <script src="../../../js/api.js"></script>
+  <script src="../../../js/utils.js"></script>
+  <script src="../js/consumer-dashboard.js"></script>
+</body>
+</html>
+

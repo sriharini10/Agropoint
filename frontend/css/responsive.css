@@ -1,0 +1,40 @@
+/* =============================================
+   AgroPoint – Responsive Styles
+   ============================================= */
+@import url('variables.css');
+
+/* Tablet – 1024px */
+@media (max-width: 1024px) {
+  .grid-4 { grid-template-columns: repeat(2, 1fr); }
+  .grid-3 { grid-template-columns: repeat(2, 1fr); }
+  .container { padding: 0 var(--sp-md); }
+}
+
+/* Mobile – 768px */
+@media (max-width: 768px) {
+  .grid-4, .grid-3, .grid-2 { grid-template-columns: 1fr; }
+  .page-layout { display: block; }
+  .agro-sidebar {
+    display: none;
+    position: fixed;
+    top: 65px;
+    left: 0;
+    bottom: 0;
+    z-index: var(--z-overlay);
+    box-shadow: var(--shadow-lg);
+  }
+  .agro-sidebar.open { display: block; }
+  .nav-menu { display: none; }
+  .hamburger { display: block; }
+  .btn-lg { font-size: var(--font-size-base); padding: var(--sp-sm) var(--sp-lg); }
+  .card-body { padding: var(--sp-md); }
+  h1 { font-size: var(--font-size-xl); }
+  h2 { font-size: var(--font-size-lg); }
+}
+
+/* Small Mobile – 480px */
+@media (max-width: 480px) {
+  .container { padding: 0 var(--sp-sm); }
+  .btn { padding: var(--sp-xs) var(--sp-md); font-size: var(--font-size-xs); }
+  .flex-between { flex-direction: column; gap: var(--sp-sm); }
+}

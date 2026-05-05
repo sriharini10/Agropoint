@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>AgroPoint - கூடை</title>
+  <link rel="stylesheet" href="../../../css/global.css">
+  <link rel="stylesheet" href="../css/cart.css">
+</head>
+<body>
+  <div id="navbarPlaceholder"></div>
+  <div class="page-layout flex">
+    <div id="sidebarPlaceholder"></div>
+    <main class="main-content">
+      <div class="container">
+        <h1 class="mt-md">🛒 <span data-i18n="cart.cart">Shopping Cart</span></h1>
+        <div class="cart-layout mt-lg">
+          <div id="cartItemsSection">
+            <div id="cartItems"><div class="spinner"></div></div>
+          </div>
+          <div class="cart-summary card">
+            <div class="card-body">
+              <h2>ஆர்டர் சுருக்கம்</h2>
+              <div class="summary-row"><span data-i18n="cart.subtotal">Subtotal</span><span id="subtotal">₹0</span></div>
+              <div class="summary-row"><span data-i18n="cart.delivery">Delivery Charges</span><span id="deliveryCharge">₹0</span></div>
+              <hr style="margin:12px 0;">
+              <div class="summary-row total-row"><strong data-i18n="cart.total">Total</strong><strong id="totalAmount">₹0</strong></div>
+              <div id="nearbyTip" class="nearby-tip" style="display:none;"></div>
+              <button class="btn btn-primary btn-full mt-md" onclick="proceedToCheckout()" data-i18n="cart.checkout">Proceed to Checkout</button>
+              <a href="/frontend/modules/consumer/pages/dashboard.html" class="btn btn-outline btn-full mt-sm">ஷாப்பிங்கை தொடரவும்</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script src="../../../js/api.js"></script>
+  <script src="../../../js/utils.js"></script>
+  <script src="../js/cart.js"></script>
+</body>
+</html>

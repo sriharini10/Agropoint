@@ -1,0 +1,26 @@
+{
+  "_comment": "AgroPoint Sample Seed Data",
+  "users": [
+    {
+      "name": "Ravi Kumar",
+      "email": "ravi@example.com",
+      "phone": "9876543210",
+      "roles": ["farmer"],
+      "activeRole": "farmer",
+      "location": { "city": "Chennai", "state": "Tamil Nadu", "pincode": "600001", "lat": 13.08, "lng": 80.27 }
+    },
+    {
+      "name": "Priya Devi",
+      "email": "priya@example.com",
+      "phone": "9876543211",
+      "roles": ["consumer", "farmer"],
+      "activeRole": "consumer",
+      "location": { "city": "Chennai", "state": "Tamil Nadu", "pincode": "600010" }
+    }
+  ],
+  "products": [
+    { "name": "Tomato", "nameTa": "தக்காளி", "category": "vegetables", "price": 30, "unit": "kg", "stock": 500, "isOrganic": false },
+    { "name": "Paddy",  "nameTa": "நெல்",    "category": "grains",     "price": 25, "unit": "kg", "stock": 2000, "isOrganic": true  },
+    { "name": "Millets","nameTa": "கேழ்வரகு","category": "grains",     "price": 60, "unit": "kg", "stock": 300,  "isOrganic": true  }
+  ]
+}

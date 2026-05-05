@@ -1,0 +1,30 @@
+<!-- AgroPoint - Reusable Sidebar Component (role-aware) -->
+<aside class="agro-sidebar" id="agroSidebar">
+  <!-- Farmer Sidebar (shown when role=farmer) -->
+  <nav id="farmerSidebar" class="sidebar-nav">
+    <div class="sidebar-section-label" style="padding:8px 20px;font-size:11px;font-weight:700;letter-spacing:1px;color:var(--color-text-muted);text-transform:uppercase;">Farmer</div>
+    <a class="sidebar-link" href="/frontend/modules/farmer/pages/dashboard.html">&#127968; <span data-i18n="farmer.dashboard">Dashboard</span></a>
+    <a class="sidebar-link" href="/frontend/modules/product/pages/add-product.html">&#10133; <span data-i18n="farmer.add_product">Add Product</span></a>
+    <a class="sidebar-link" href="/frontend/modules/product/pages/my-products.html">&#128230; <span data-i18n="farmer.my_products">My Products</span></a>
+    <a class="sidebar-link" href="/frontend/modules/order/pages/farmer-orders.html">&#128722; <span data-i18n="farmer.orders">Orders</span></a>
+    <a class="sidebar-link" href="/frontend/modules/equipment/pages/my-equipment.html">&#128668; <span data-i18n="farmer.equipment">Equipment Rental</span></a>
+    <a class="sidebar-link" href="/frontend/modules/resource/pages/resources.html">&#127793; <span data-i18n="farmer.resources">Resources</span></a>
+    <a class="sidebar-link" href="/frontend/modules/network/pages/network.html">&#128101; <span data-i18n="farmer.network">Network</span></a>
+    <a class="sidebar-link" href="/frontend/modules/analytics/pages/analytics.html">&#128202; <span data-i18n="farmer.analytics">Analytics</span></a>
+    <a class="sidebar-link" href="/frontend/modules/chat/pages/chat.html">&#128172; <span data-i18n="nav.chat">Chat</span></a>
+    <a class="sidebar-link" href="/frontend/modules/notification/pages/notifications.html">&#128276; <span data-i18n="nav.notifications">Notifications</span></a>
+    <a class="sidebar-link" href="/frontend/modules/chatbot/pages/chatbot.html">&#129302; <span data-i18n="chatbot.title">AgroBot</span></a>
+  </nav>
+  <!-- Consumer Sidebar (shown when role=consumer) -->
+  <nav id="consumerSidebar" class="sidebar-nav" style="display:none;">
+    <div class="sidebar-section-label" style="padding:8px 20px;font-size:11px;font-weight:700;letter-spacing:1px;color:var(--color-text-muted);text-transform:uppercase;">Consumer</div>
+    <a class="sidebar-link" href="/frontend/modules/consumer/pages/dashboard.html">&#127968; <span data-i18n="consumer.dashboard">Dashboard</span></a>
+    <a class="sidebar-link" href="/frontend/modules/search/pages/search.html">&#128269; <span data-i18n="nav.products">Browse</span></a>
+    <a class="sidebar-link" href="/frontend/modules/cart/pages/cart.html">&#128722; <span data-i18n="consumer.cart">Cart</span></a>
+    <a class="sidebar-link" href="/frontend/modules/order/pages/consumer-orders.html">&#128230; <span data-i18n="consumer.orders">Orders</span></a>
+    <a class="sidebar-link" href="/frontend/modules/consumer/pages/wishlist.html">&#10084;&#65039; <span data-i18n="consumer.wishlist">Wishlist</span></a>
+    <a class="sidebar-link" href="/frontend/modules/chat/pages/chat.html">&#128172; <span data-i18n="nav.chat">Chat</span></a>
+    <a class="sidebar-link" href="/frontend/modules/notification/pages/notifications.html">&#128276; <span data-i18n="nav.notifications">Notifications</span></a>
+    <a class="sidebar-link" href="/frontend/modules/chatbot/pages/chatbot.html">&#129302; <span data-i18n="chatbot.title">AgroBot</span></a>
+  </nav>
+</aside>

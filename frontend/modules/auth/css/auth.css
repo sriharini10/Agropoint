@@ -1,0 +1,28 @@
+/* AgroPoint – Auth Module Styles */
+.auth-body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #1B5E20 0%, #2E7D32 40%, #388E3C 100%);
+  padding: var(--sp-lg);
+}
+.auth-container { width: 100%; max-width: 460px; }
+.auth-brand { text-align: center; color: #fff; margin-bottom: var(--sp-lg); }
+.auth-brand h1 { font-size: var(--font-size-2xl); font-weight: 800; margin-top: var(--sp-sm); }
+.auth-brand p  { opacity: .8; font-size: var(--font-size-sm); margin-top: 4px; }
+.auth-card { border-radius: var(--radius-lg); background: #fff; }
+.auth-card h2 { font-size: var(--font-size-xl); color: var(--color-primary-dark); margin-bottom: 4px; }
+.show-pwd-btn {
+  position: absolute; right: 12px; top: 50%; transform: translateY(-50%);
+  background: none; border: none; cursor: pointer; font-size: 18px;
+}
+.role-option {
+  flex: 1; display: flex; flex-direction: column; align-items: center; gap: 6px;
+  padding: 16px; border: 2px solid var(--color-border); border-radius: var(--radius-md);
+  cursor: pointer; font-weight: 600; transition: all var(--transition-fast);
+}
+.role-option:has(input:checked),
+.role-option.selected { border-color: var(--color-primary); background: #E8F5E9; }
+.role-option span:first-of-type { font-size: 28px; }
+.lang-switcher { display: flex; gap: 8px; justify-content: center; }

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>AgroPoint – Farmer Dashboard</title>
+  <link rel="stylesheet" href="../../../css/global.css">
+  <link rel="stylesheet" href="../css/farmer.css">
+</head>
+<body>
+  <!-- Navbar injected by JS -->
+  <div id="navbarPlaceholder"></div>
+  <div class="page-layout flex">
+    <div id="sidebarPlaceholder"></div>
+    <main class="main-content">
+      <div class="container">
+        <div id="dashboardLanguageSwitcher" class="mt-md" style="display:flex;justify-content:flex-end;"></div>
+        <!-- Welcome Banner -->
+        <div class="welcome-banner">
+          <div>
+            <h1><span data-i18n="farmer.welcome">Welcome</span>, <span id="farmerName">Farmer</span>!</h1>
+            <div class="exp-stars" id="expStars"></div>
+            <p class="text-muted" id="farmType"></p>
+          </div>
+          <button class="btn btn-secondary" onclick="window.location.href='/frontend/modules/product/pages/add-product.html'" data-i18n="farmer.add_product">+ Add Crop</button>
+        </div>
+
+        <!-- Stats Grid -->
+        <div class="grid-4 stats-grid mt-lg">
+          <div class="stat-card card">
+            <div class="card-body">
+              <span class="stat-icon">💰</span>
+              <h3 id="totalRevenue">₹0</h3>
+              <p data-i18n="farmer.total_revenue">Total Revenue</p>
+            </div>
+          </div>
+          <div class="stat-card card">
+            <div class="card-body">
+              <span class="stat-icon">📦</span>
+              <h3 id="totalOrders">0</h3>
+              <p data-i18n="farmer.total_orders">Total Orders</p>
+            </div>
+          </div>
+          <div class="stat-card card">
+            <div class="card-body">
+              <span class="stat-icon">🌱</span>
+              <h3 id="productsListed">0</h3>
+              <p data-i18n="farmer.products_listed">Products Listed</p>
+            </div>
+          </div>
+          <div class="stat-card card">
+            <div class="card-body">
+              <span class="stat-icon">🌿</span>
+              <h3 id="organicCount">0</h3>
+              <p data-i18n="farmer.organic_crops">Organic Crops</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Demand Alerts -->
+        <div class="section-header mt-lg flex-between">
+          <h2>🔔 <span data-i18n="farmer.demand_alert">Demand Alerts</span></h2>
+        </div>
+        <div id="demandAlerts" class="demand-alerts-list">
+          <div class="spinner"></div>
+        </div>
+
+        <!-- Recent Orders -->
+        <div class="section-header mt-lg flex-between">
+          <h2 data-i18n="order.recent_orders">Recent Orders</h2>
+          <a href="/frontend/modules/order/pages/farmer-orders.html" data-i18n="common.view_all">View All</a>
+        </div>
+        <div id="recentOrders" class="orders-list">
+          <div class="spinner"></div>
+        </div>
+
+        <!-- Mini Analytics Chart Placeholder -->
+        <div class="section-header mt-lg flex-between">
+          <h2 data-i18n="analytics.revenue_overview">Revenue Overview</h2>
+          <a href="/frontend/modules/analytics/pages/analytics.html" data-i18n="analytics.full_analytics">Full Analytics</a>
+        </div>
+        <div class="card mt-sm">
+          <div class="card-body">
+            <canvas id="miniRevenueChart" height="120"></canvas>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <div id="footerPlaceholder"></div>
+  <script src="../../../js/api.js"></script>
+  <script src="../../../js/utils.js"></script>
+  <script src="../js/farmer-dashboard.js"></script>
+</body>
+</html>

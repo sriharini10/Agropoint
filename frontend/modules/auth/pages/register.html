@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>AgroPoint – Register</title>
+  <link rel="stylesheet" href="../../../css/global.css">
+  <link rel="stylesheet" href="../css/auth.css">
+</head>
+<body class="auth-body">
+  <div class="auth-container">
+    <div class="auth-brand">
+      <span style="font-size:48px;">🌾</span>
+      <h1 data-i18n="app_name">AgroPoint</h1>
+      <p data-i18n="tagline">Connecting Farmers & Consumers Directly</p>
+    </div>
+    <div class="auth-card card">
+      <div class="card-body">
+        <h2 data-i18n="auth.register">Create Account</h2>
+
+        <!-- Role Selection -->
+        <div class="role-select-row" style="display:flex;gap:12px;margin:16px 0;">
+          <label class="role-option" id="roleOptionFarmer">
+            <input type="radio" name="role" value="farmer" id="roleFarmer">
+            <span>🌾</span><span data-i18n="auth.farmer">Farmer</span>
+          </label>
+          <label class="role-option" id="roleOptionConsumer">
+            <input type="radio" name="role" value="consumer" id="roleConsumer" checked>
+            <span>🛒</span><span data-i18n="auth.consumer">Consumer</span>
+          </label>
+        </div>
+
+        <div id="alertBox"></div>
+
+        <form id="registerForm" novalidate>
+          <div class="form-group">
+            <label class="form-label" data-i18n="auth.name">Full Name</label>
+            <input type="text" id="regName" class="form-input" placeholder="Your full name" required>
+          </div>
+          <div class="form-group">
+            <label class="form-label" data-i18n="auth.email">Email</label>
+            <input type="email" id="regEmail" class="form-input" placeholder="you@example.com" required>
+          </div>
+          <div class="form-group">
+            <label class="form-label" data-i18n="auth.phone">Phone Number</label>
+            <input type="tel" id="regPhone" class="form-input" placeholder="10-digit number" maxlength="10" required>
+          </div>
+          <div class="form-group">
+            <label class="form-label" data-i18n="auth.city">City</label>
+            <input type="text" id="regCity" class="form-input" placeholder="Your city" required>
+          </div>
+          <div class="form-group">
+            <label class="form-label" data-i18n="auth.state">State</label>
+            <input type="text" id="regState" class="form-input" placeholder="Your state" required>
+          </div>
+          <div class="form-group">
+            <label class="form-label" data-i18n="auth.pincode">Pincode</label>
+            <input type="text" id="regPincode" class="form-input" placeholder="6-digit pincode" maxlength="6" required>
+          </div>
+
+          <!-- Farmer-specific fields -->
+          <div id="farmerFields" style="display:none;">
+            <div class="form-group">
+              <label class="form-label" data-i18n="farmer.experience_years">Years of Experience</label>
+              <input type="number" id="regExperience" class="form-input" placeholder="e.g. 5" min="0">
+            </div>
+            <div class="form-group">
+              <label class="form-label">Farm Type</label>
+              <select id="regFarmType" class="form-select">
+                <option value="crops">Crops</option>
+                <option value="organic">Organic</option>
+                <option value="dairy">Dairy</option>
+                <option value="mixed">Mixed</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" data-i18n="auth.password">Password</label>
+            <div style="position:relative;">
+              <input type="password" id="regPassword" class="form-input" placeholder="Create a strong password" required>
+              <button type="button" class="show-pwd-btn" onclick="togglePassword('regPassword')">👁</button>
+            </div>
+            <!-- Password Checklist -->
+            <ul id="passwordChecklist" style="margin-top:8px;padding-left:0;"></ul>
+          </div>
+          <div class="form-group">
+            <label class="form-label" data-i18n="auth.confirm_password">Confirm Password</label>
+            <input type="password" id="regConfirmPassword" class="form-input" placeholder="Repeat password" required>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full mt-md" data-i18n="auth.register">Create Account</button>
+        </form>
+        <p class="mt-md text-center" style="font-size:14px;">
+          <span data-i18n="auth.already_account">Already have an account?</span>
+          <a href="login.html" data-i18n="auth.login">Login</a>
+        </p>
+        <div class="lang-switcher mt-md">
+          <button onclick="setLanguage('en')" class="btn btn-outline btn-sm">English</button>
+          <button onclick="setLanguage('ta')" class="btn btn-outline btn-sm">தமிழ்</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="../../../js/api.js"></script>
+  <script src="../../../js/utils.js"></script>
+  <script src="../../../js/validation.js"></script>
+  <script src="../js/register.js"></script>
+</body>
+</html>

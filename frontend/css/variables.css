@@ -1,0 +1,65 @@
+/* =============================================
+   AgroPoint – CSS Variables (Design Tokens)
+   ============================================= */
+:root {
+  /* Brand Colors */
+  --color-primary:       #2E7D32;  /* deep green */
+  --color-primary-light: #4CAF50;
+  --color-primary-dark:  #1B5E20;
+  --color-secondary:     #FF8F00;  /* amber */
+  --color-secondary-light: #FFB300;
+  --color-accent:        #00ACC1;  /* teal */
+
+  /* Neutrals */
+  --color-bg:        #F9FBF7;
+  --color-surface:   #FFFFFF;
+  --color-border:    #D7E8D4;
+  --color-text:      #1C2B1E;
+  --color-text-muted:#6B7A6D;
+
+  /* Status */
+  --color-success: #43A047;
+  --color-warning: #FB8C00;
+  --color-error:   #E53935;
+  --color-info:    #039BE5;
+
+  /* Spacing */
+  --sp-xs:  4px;
+  --sp-sm:  8px;
+  --sp-md:  16px;
+  --sp-lg:  24px;
+  --sp-xl:  40px;
+  --sp-2xl: 64px;
+
+  /* Border Radius */
+  --radius-sm:  6px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-full: 9999px;
+
+  /* Shadow */
+  --shadow-sm: 0 1px 4px rgba(0,0,0,.08);
+  --shadow-md: 0 4px 16px rgba(0,0,0,.12);
+  --shadow-lg: 0 8px 32px rgba(0,0,0,.16);
+
+  /* Typography */
+  --font-family: 'Segoe UI', 'Noto Sans Tamil', Arial, sans-serif;
+  --font-size-xs:   12px;
+  --font-size-sm:   14px;
+  --font-size-base: 16px;
+  --font-size-lg:   20px;
+  --font-size-xl:   24px;
+  --font-size-2xl:  32px;
+  --font-size-3xl:  48px;
+
+  /* Transitions */
+  --transition-fast:   0.15s ease;
+  --transition-normal: 0.25s ease;
+  --transition-slow:   0.4s ease;
+
+  /* Z-Index */
+  --z-dropdown: 100;
+  --z-modal:    200;
+  --z-toast:    300;
+  --z-overlay:  400;
+}

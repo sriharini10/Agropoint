@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>AgroPoint - Search</title>
+  <link rel="stylesheet" href="../../../css/global.css">
+  <link rel="stylesheet" href="../css/search.css">
+</head>
+<body>
+  <div id="navbarPlaceholder"></div>
+  <div class="page-layout flex">
+    <div id="sidebarPlaceholder"></div>
+    <main class="main-content">
+      <div class="container">
+        <section class="search-hero mt-md">
+          <div>
+            <p class="search-kicker" id="searchHeroKicker">Product Search</p>
+            <h1 id="searchHeroTitle">Search fresh products from AgroPoint farmers</h1>
+            <p class="text-muted" id="searchHeroSubtitle">Search by crop name, Tamil name, organic term, or product category.</p>
+          </div>
+          <form id="searchForm" class="search-shell">
+            <input type="search" id="searchQuery" class="form-input search-shell__input" placeholder="Search tomato, millets, organic onion..." autocomplete="off">
+            <button type="submit" class="btn btn-primary" id="searchSubmitBtn">Search</button>
+          </form>
+        </section>
+        <div id="contentArea"><div class="spinner"></div></div>
+      </div>
+    </main>
+  </div>
+  <script src="../../../js/api.js"></script>
+  <script src="../../../js/utils.js"></script>
+  <script src="../js/search.js"></script>
+</body>
+</html>
+
